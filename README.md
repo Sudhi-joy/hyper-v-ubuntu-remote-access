@@ -34,7 +34,7 @@ hostname -I
 whoami
 ```
 
-![Hyper-V Ubuntu](images/hyper-v-ubuntu.png)
+![Hyper-V Ubuntu](screenshotss/hyper-v-ubuntu.png)
 
 ## 2. SSH Remote Access
 
@@ -55,7 +55,7 @@ uptime
 lsb_release -a
 ```
 
-![SSH Connection](images/ssh-connection.png)
+![SSH Connection](screenshotss/ssh-connection.png)
 
 ## 3. Firewall Configuration
 
@@ -72,7 +72,7 @@ Verified the firewall configuration:
 sudo ufw status verbose
 ```
 
-![Firewall Rules](images/firewall-rules.png)
+![Firewall Rules](screenshots/firewall-rules.png)
 
 ## 4. Remote Desktop Access
 
@@ -83,7 +83,7 @@ Connection and XRDP.
 mstsc /v:192.168.211.238
 ```
 
-![XRDP Login](images/rdp-login.png)
+![XRDP Login](screenshots/rdp-login.png)
 
 ## 5. Troubleshooting
 
@@ -185,7 +185,7 @@ sudo systemctl restart xrdp
 
 XRDP returned a login failure.
 
-![RDP Login Error](images/rdp-login-error.png)
+![RDP Login Error](screenshots/rdp-login-error.png)
 
 **Investigation:**
 
@@ -214,7 +214,7 @@ Corrected the username from sudhipt to sudhi.
 
 Successfully established a remote desktop session.
 
-![RDP Connection Success](images/rdp-connection-success.png)
+![RDP Connection Success](screenshots/rdp-connection-success.png)
 
 ## Results
 

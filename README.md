@@ -1,3 +1,4 @@
+
 # Hyper-V Ubuntu Remote Access Lab
 
 ## Overview
@@ -34,7 +35,7 @@ hostname -I
 whoami
 ```
 
-![Hyper-V Ubuntu](screenshotss/hyper-v-ubuntu.png)
+![Hyper-V Ubuntu](screenshots/hyper-v-ubuntu.png)
 
 ## 2. SSH Remote Access
 
@@ -55,7 +56,7 @@ uptime
 lsb_release -a
 ```
 
-![SSH Connection](screenshotss/ssh-connection.png)
+![SSH Connection](screenshots/ssh-connection.png)
 
 ## 3. Firewall Configuration
 
